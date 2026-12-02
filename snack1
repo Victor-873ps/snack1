@@ -1,0 +1,161 @@
+import { View, Text, ScrollView, StyleSheet } from 'react-native';
+
+export default function App() {
+  return (
+    <ScrollView style={styles.container}>
+     
+      <View style={styles.header}>
+        <Text style={styles.titulo}>Esquina do Sabor</Text>
+
+        <Text style={styles.subtitulo}>Um projeto +TI</Text>
+      </View>
+
+      <View style={styles.apresentacao}>
+        <Text style={styles.tituloSecao}>Seja bem-vindo!</Text>
+
+        <Text style={styles.descricao}>
+          Este é um projeto feito pelos alunos do +TI para o Seu João
+        </Text>
+      </View>
+
+      <View style={styles.cardapio}>
+        <Text style={styles.tituloSecao}>Cardápio</Text>
+
+        <View style={styles.card}>
+          <Text style={styles.nomeProduto}>Café do bom</Text>
+
+          <Text style={styles.descricao}>Café quente e saboroso.</Text>
+
+          <Text style={styles.preco}>R$ 5,00</Text>
+        </View>
+
+        <View style={styles.card}>
+          <Text style={styles.nomeProduto}>Sanduíche duvidoso</Text>
+
+          <Text style={styles.descricao}>
+            Preparado com ingredientes frescos...
+          </Text>
+
+          <Text style={styles.preco}>R$ 12,00</Text>
+        </View>
+
+        <View style={styles.card}>
+          <Text style={styles.nomeProduto}>Bolo de Chocolate</Text>
+
+          <Text style={styles.descricao}>Pelo menos eu acho que é de Chocolate.</Text>
+
+          <Text style={styles.preco}>R$ 8,00</Text>
+        </View>
+
+        <View style={styles.card}>
+          <Text style={styles.nomeProduto}>Cachorro Quente</Text>
+              
+          <Text style={styles.descricao}>Brutal fazem até cachorro de comida.</Text>
+
+          <Text style={styles.preco}>R$ 4,00</Text>
+        </View>
+
+        <View style={styles.card}>
+          <Text style={styles.nomeProduto}>Hamburger</Text>
+
+          <Text style={styles.descricao}>Compre com sua segurança em risco, sem duvida colocaram até molho especial</Text>
+
+          <Text style={styles.preco}>R$ 16,00</Text>
+        </View>
+
+        <View style={styles.card}>
+          <Text style={styles.nomeProduto}>Pizza</Text>
+
+          <Text style={styles.descricao}>Calabresaaaaaaaaaa, ish quem foi que escreveu esta mensagem, só n fui eu</Text>
+
+          <Text style={styles.preco}>R$ 15,00</Text>
+        </View>
+      </View>
+
+      <View style={styles.footer}>
+        <Text style={styles.textoFooter}>Esquina do Sabor - 2026</Text>
+      </View>
+    </ScrollView>
+  );
+}
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    backgroundColor: 'pink',
+  },
+
+  header: {
+    backgroundColor: 'cyan',
+    padding: 30,
+    paddingTop: 50,
+    alignItems: 'center',
+  },
+
+  titulo: {
+    fontSize: 28,
+    fontWeight: 'bold',
+    color: '#FFFFFF',
+  },
+
+  subtitulo: {
+    fontSize: 16,
+    color: '#F2D9B8',
+    marginTop: 5,
+  },
+
+  apresentacao: {
+    padding: 25,
+    alignItems: 'center',
+  },
+
+  tituloSecao: {
+    fontSize: 22,
+    fontWeight: 'bold',
+    color: '#59351F',
+    marginBottom: 10,
+  },
+
+  descricao: {
+    fontSize: 14,
+    color: '#777777',
+  },
+
+  cardapio: {
+    padding: 20,
+  },
+
+  card: {
+    backgroundColor: '#FFFFFF',
+    padding: 20,
+    marginBottom: 15,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: '#E6D5C3',
+  },
+
+  nomeProduto: {
+    fontSize: 20,
+    fontWeight: 'bold',
+    color: '#59351F',
+    marginBottom: 5,
+  },
+
+  preco: {
+    fontSize: 18,
+    fontWeight: 'bold',
+    color: '#388E3C',
+    marginTop: 10,
+  },
+
+  footer: {
+    backgroundColor: '#59351F',
+    padding: 20,
+    alignItems: 'center',
+  },
+
+  textoFooter: {
+    fontSize: 14,
+    color: '#FFFFFF',
+  },
+});
